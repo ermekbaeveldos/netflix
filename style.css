@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.clock {
+  margin: 0 auto;
+  width: 500px;
+  height: 800px;
+  background-color: rgba(0, 0, 0, 0.615);
+}
+body {
+  background-image: url("https://cdn.mos.cms.futurecdn.net/rDJegQJaCyGaYysj2g5XWY.jpg");
+  font-family: Arial, Helvetica, sans-serif;
+}
+.clock h1 {
+  color: white;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.clock {
+  margin-top: 80px;
+  padding-left: 80px;
+  padding-top: 60px;
+}
+.clock input {
+  width: 400px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.097);
+  border: 1px solid white;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-size: 20px;
+  padding-left: 20px;
+}
+.clock button {
+  width: 400px;
+  height: 50px;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  border: none;
+  color: white;
+  margin-bottom: 20px;
+}
+.block button {
+  width: 400px;
+  height: 50px;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: rgba(213, 197, 197, 0.258);
+  border: none;
+  color: white;
+  margin-bottom: 25px;
+}
+.clock h2 {
+  color: white;
+  margin-left: 190px;
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-weight: 100;
+}
+.rock a {
+  color: white;
+  margin-left: 150px;
+  font-size: 18px;
+}
+.chek {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+.chek input {
+  width: 25px;
+  height: 25px;
+}
+.chek h5 {
+  color: white;
+  font-size: 17px;
+  font-weight: 100;
+  margin-top: 3px;
+}
+.clock h6 {
+  color: rgba(255, 255, 255, 0.714);
+  font-size: 17px;
+  font-weight: 100;
+  margin-top: 3px;
+}
+.clock h6 span {
+  font-size: 20px;
+  font-weight: 700;
+}
+.clock p {
+  color: rgba(171, 150, 150, 0.488);
+  font-size: 15px;
+  padding-top: 30px;
+}
+.lock a {
+  color: blue;
+  margin-right: 300px;
+  margin-top: 20px;
+}
